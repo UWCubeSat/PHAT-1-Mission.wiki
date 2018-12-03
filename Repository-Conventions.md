@@ -4,9 +4,13 @@
 ## 2. Contents:
 1. Intro
 2. Contents
+
 3. Repo Structure
-3.1. Folder Structure
-3.2. Branch Structure
+
+  3.1. Folder Structure
+
+  3.2. Branch Structure
+
 ## 3. Repo Structure:
 3.0.1. The will be one primary git repository for PHAT-1. All software-related documentation, issues, and planning will be in that repository.
 3.0.2. The origin copy of the repository will be on Github, in a project called “PHAT-1 Mission” in the organization UW CubeSat, hosted on Github, at this URL: https://github.com/UWCubeSat/PHAT-1-Mission. Members will pull from, push to, and create merge requests on this remote.
