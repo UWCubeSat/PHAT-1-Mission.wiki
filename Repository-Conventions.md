@@ -33,7 +33,7 @@
 3.2.2.1. The Develop Branch will be the most active branch, keeping track of our overall progress, and should generally be in a working condition. While this branch is not protected, people SHOULD NOT commit directly to develop, but rather pull request. Any other member can approve and merge a request into master, UNLESS there is a merge conflict, at which point the owner of the file(s) in question should assist with the merge.
 #### 3.2.3. functional/ops Branch
 3.2.3.1. This is a protected branch that will have a completely safe configuration for flight. Merge requests are a must, and multiple subteam leads very familiar with operations should be the only ones approving and merging requests to ensure that no breaking changes get pushed.
-##### 3.2.4. feature branches
+#### 3.2.4. feature branches
 3.2.4.1. Most of your direct ground/flight software commits will be to feature branches. These will be named feature/*. This subdirectory will help us reduce root level branches.
 #### 3.2.5. functional branches
 3.2.5.1. Branches that have features that require continuous development and integration will go here. (dbcdev from DubSat1 would be an example) These will be named functional/*. This subdirectory will help us reduce root level branches.
