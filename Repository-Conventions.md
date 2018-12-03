@@ -2,14 +2,16 @@
 ## 1. Introduction:
 1.0.1. Here at the Husky Satellite lab, we use git for managing our codebase as multiple people contribute to it at the same time.
 ## 2. Contents:
+
 1. Intro
+
 2. Contents
 
 3. Repo Structure
 
-  3.1. Folder Structure
+3.1. Folder Structure
 
-  3.2. Branch Structure
+3.2. Branch Structure
 
 ## 3. Repo Structure:
 3.0.1. The will be one primary git repository for PHAT-1. All software-related documentation, issues, and planning will be in that repository.
