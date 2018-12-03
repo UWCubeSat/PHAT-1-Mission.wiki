@@ -28,7 +28,7 @@
 3.1.2.3. The platform folder will contain the platform software for each hardware platform we target on the balloon. For instance, if we are targeting MSP430s and Raspberry Pis, we would have a folder called msp-430 and a folder called rpi. Software components that may be necessary for multiple components in the satellite (such as code to interact with the bus) will be put here. Even if there is only one of a type of hardware platform, the platform folder should still be used as if there were multiple of that type. This will make the code easier to extend to future missions.
 3.1.2.4. The modules folder will likely have one folder per module, as well as test modules. The folder names should be named ss_modulename, and modules used for testing purposes (that will not correspond to modules on the satellite) should be named test_modulename.
 ### 3.2. Branch Structure:
-3.2.0.1. There will be three primary branches for the repository: master, develop and functional/ops. The remaining branches will be in the feature/*, functional/* and teams/*
+3.2.0.1. There will be three primary branches for the repository: master, develop and functional/ops. The remaining branches will be in the feature/\*, functional/\* and teams/\*
 #### 3.2.1. Master Branch
 3.2.1.1. The Master Branch will be the default branch of the repository, and the most protected branch. This branch should contain progress conservatively with the least amount of bugs, a safe “checkpoint.” we can go back to if something goes wrong. People cannot commit directly to master, and must pull request. Leads should be the only people merging those merge requests to master.
 #### 3.2.2. Develop Branch
